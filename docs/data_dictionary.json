@@ -1,0 +1,139 @@
+{
+  "age": {
+    "dtype": "int64",
+    "n_unique": 41,
+    "sample_values": [
+      63,
+      67,
+      37,
+      41,
+      56
+    ]
+  },
+  "sex": {
+    "dtype": "int64",
+    "n_unique": 2,
+    "sample_values": [
+      1,
+      0
+    ]
+  },
+  "cp": {
+    "dtype": "int64",
+    "n_unique": 5,
+    "sample_values": [
+      1,
+      4,
+      3,
+      2,
+      0
+    ]
+  },
+  "trestbps": {
+    "dtype": "int64",
+    "n_unique": 50,
+    "sample_values": [
+      145,
+      160,
+      120,
+      130,
+      140
+    ]
+  },
+  "chol": {
+    "dtype": "int64",
+    "n_unique": 152,
+    "sample_values": [
+      233,
+      286,
+      229,
+      250,
+      204
+    ]
+  },
+  "fbs": {
+    "dtype": "int64",
+    "n_unique": 2,
+    "sample_values": [
+      1,
+      0
+    ]
+  },
+  "restecg": {
+    "dtype": "int64",
+    "n_unique": 3,
+    "sample_values": [
+      2,
+      0,
+      1
+    ]
+  },
+  "thalach": {
+    "dtype": "int64",
+    "n_unique": 91,
+    "sample_values": [
+      150,
+      108,
+      129,
+      187,
+      172
+    ]
+  },
+  "exang": {
+    "dtype": "int64",
+    "n_unique": 2,
+    "sample_values": [
+      0,
+      1
+    ]
+  },
+  "oldpeak": {
+    "dtype": "float64",
+    "n_unique": 40,
+    "sample_values": [
+      2.3,
+      1.5,
+      2.6,
+      3.5,
+      1.4
+    ]
+  },
+  "slope": {
+    "dtype": "int64",
+    "n_unique": 3,
+    "sample_values": [
+      3,
+      2,
+      1
+    ]
+  },
+  "ca": {
+    "dtype": "int64",
+    "n_unique": 4,
+    "sample_values": [
+      0,
+      3,
+      2,
+      1
+    ]
+  },
+  "thal": {
+    "dtype": "int64",
+    "n_unique": 5,
+    "sample_values": [
+      2,
+      3,
+      4,
+      0,
+      1
+    ]
+  },
+  "target": {
+    "dtype": "int64",
+    "n_unique": 2,
+    "sample_values": [
+      0,
+      1
+    ]
+  }
+}
