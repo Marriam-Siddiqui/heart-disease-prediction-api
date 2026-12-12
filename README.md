@@ -41,7 +41,7 @@ Training: src/data_load.py → src/preprocess.py / src/feature_engineering.py
 
 ### Prerequisites
 
-- Python 3.11 or later (the pinned dependencies are tested with Python 3.11).
+- Python 3.11 (the container base image and pinned dependency target).
 - Docker Engine and the Docker Compose plugin, if using containers.
 
 ### Local installation
