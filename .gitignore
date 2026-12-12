@@ -1,0 +1,48 @@
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python environments, bytecode, and test/build output
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# User uploads and local health-data files
+uploads/
+data/
+
+# Training artifacts; retain only the small API-serving bundle
+*.pkl
+*.joblib
+*.onnx
+*.h5
+*.pt
+*.pth
+*.safetensors
+!models/model_v1.joblib
+!models/preprocessor_v1.joblib
+models/*.csv
+models/*.json
+!models/feature_names.json
+
+# JavaScript dependencies, if any are added later
+node_modules/
